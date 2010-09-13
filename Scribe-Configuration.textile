@@ -91,6 +91,12 @@ File Stores write messages to a file.
 
 *base_filename*: defaults to category name
 
+*use_hostname_sub_directory*: yes/no, default no 
+* Create a subdirectory using the server's hostname
+
+*sub_directory*: string
+* Create a subdirectory with the specified name
+
 *rotate_period*: "hourly", "daily", or "never"; "never" by default
 * determines how often to create new files
 
