@@ -149,7 +149,7 @@ max_write_size=4096
 
 h2. Network Store Configuration
 
-Network Stores forward messages to other Scribe Servers.
+Network Stores forward messages to other Scribe Servers.  Scribe keeps persistent connections open as long as it is able to send messages. (It will only re-open a connection on error or if the downstream machine is overloaded).  Scribe will send messages in batches during normal operation based on how many messages are currently sitting in the queue waiting to be sent. (If Scribe is backed up and buffering messages to local disk, Scribe will send messages in chunks based on the buffer file sizes.)
 
 *remote_host*: name or ip of remote host to forward messages
 *remote_port*: port number on remote host
