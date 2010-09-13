@@ -11,7 +11,8 @@ h3.  Global Configuration Variables
 
 *max_msg_per_second*:
 * used in scribeHandler::throttleDeny
-* default 100,000
+* default 0
+* the default value is 0 and this parameter is ignored if the value is 0. With recent changes this parameter has become less relevant, and max_queue_size should be the parameter used for throttling bussiness
 
 *max_queue_size*: in bytes
 * used in scribeHandler::Log
