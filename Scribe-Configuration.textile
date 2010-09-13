@@ -69,9 +69,10 @@ h2. Store Configuration Variables
 * determines how long to let the messages queue for a given category before processing the messages
 
 *must_succeed*:  yes/no
-* Whether to requeue messages and retry if a store failed to process messages.  
+* Whether to requeue messages and retry if a store failed to process messages.
+* If set to 'no', messages will be dropped if the store cannot process them.
 * Note: We recommended using Buffer Stores to specify a secondary store to handle logging failures.
-* default no
+* default yes
 
 __Example:__
 
