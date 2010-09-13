@@ -15,7 +15,7 @@ h3.  Global Configuration Variables
 
 *max_queue_size*: in bytes
 * used in scribeHandler::Log
-* default 500,000 bytes
+* default 5,000,000 bytes
 
 *check_interval*: in seconds
 * used to control how often to check each store
