@@ -15,6 +15,7 @@ h2. Using the scribe_ctrl script to monitor Scribe:
 *version* - Returns the version of the Scribe Server
 *alive* - Returns the time the server was started (unix time format, in seconds)
 *stop* - Stops the scribe server gracefully
+*reload* - Reloads the config file and reconfigures Scribe
 *counters* - Returns the following statistics (if non-zero):
 * __received good__: Number of messages received since Scribe Server was started
 * __received bad__: Number of invalid messages received
