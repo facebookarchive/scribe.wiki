@@ -202,7 +202,7 @@ retry_interval_range=10
 h2. Bucket Store Configuration
 
 Bucket Stores will hash messages to multiple files using a prefix of each message as the key.
-You can define each bucket implicitly(using a single 'bucket' definition) or explicitly (using a bucket definition for every bucket).  Bucket Stores that are defined implicitly must have a substore named "bucket" that is either a File Store or ThriftFile Store (see examples).
+You can define each bucket implicitly(using a single 'bucket' definition) or explicitly (using a bucket definition for every bucket).  Bucket Stores that are defined implicitly must have a substore named "bucket" that is either a File Store, Network store or ThriftFile Store (see examples).
 
 *num_buckets*: defaults to 1
 * number of buckets to hash into
@@ -253,6 +253,31 @@ bucket_type=key_hash
   </bucket1>
   <bucket2>
     ...
+  </bucket2>
+</store>
+
+You can also bucket into network stores as well:
+
+bc. <store>
+category=bucket_me
+type=bucket
+num_buckets=2
+bucket_type=random
+  <bucket0>
+    type=file
+    fs_type=std
+    file_path=/tmp/scribetest/bucket0
+    base_filename=bucket0
+  </bucket0>
+  <bucket1>
+    type=network
+    remote_host=wopr
+    remote_port=1463
+  </bucket1>
+  <bucket2>
+    type=network
+    remote_host=hal
+    remote_port=1463
   </bucket2>
 </store>
 
