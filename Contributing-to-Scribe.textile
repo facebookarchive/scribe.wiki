@@ -1,0 +1,25 @@
+h2. Found a bug?
+
+If you're running Scribe and have found a bug, you should make sure to include as much information as possible such as what version you're running, the version of Linux you're using, error logs, and any sort of configuration information that could be useful. Please search both the "issue tracker":http://github.com/facebook/scribe/issues and "mailing list":http://groups.google.com/group/scribe-server to see if others have run into a similar problem. If so, you don't need to open a new issue!
+
+After searching the issue tracker and the mailing list, please use the "issue tracker":http://github.com/facebook/scribe/issues to submit your bug report.
+
+h2. Wrote a patch?
+
+Awesome! We prefer unified diffs which can be generated using the _git diff_ or _diff -u_ commands. (See "learn.GitHub":http://learn.github.com/p/diff.html for a real tutorial.) Here's what you should do before submitting your patch:
+# Make you're creating the patch off of the latest version of the Scribe source.
+# Test Scribe to ensure that it still runs correctly with your code changes.
+# Ensure that Scribe still passes its unit tests with your code changes. A bonus would even be writing new unit tests (or updating existing ones) to support your changes.
+# Generate your patch file and save it to a file. For example:
+<code>git diff > whizbangs.patch</code>
+
+While bugs are submitted via the issue tracker and GitHub supports pull requests, we strongly prefer patches emailed to the "mailing list":http://groups.google.com/group/scribe-server. This makes it easier for all of the developers to review your patch, ask questions about it, and generally produce higher quality software.
+
+When you send your patch to the mailing list, please prefix your subject with [patch] and include the following information:
+# A few sentence description of what your patch does
+# What you did to test your patch
+# The patch itself!
+
+You might get a few questions, but mainly thanks for the patch!
+
+While the Apache License covers the submission of contributions, we may ask you (or your company) to sign a "Facebook Contributors License Agreement":http://developers.facebook.com/opensource/cla. We use the exact same agreement as the Apache Software Foundation and Google.
