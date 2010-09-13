@@ -20,6 +20,6 @@ When you send your patch to the mailing list, please prefix your subject with [p
 # What you did to test your patch
 # The patch itself!
 
-If you're working on a public GitHub repo, please use _git rebase_ to squash your various commits into a single commit and send a link to that along with your patch. That single commit should be identical to the patch file you send. You might get a few questions, but mainly thanks for the patch!
+If you're working on a public GitHub repo, please use _git rebase_ to squash your various commits into a single commit and send a link to that along with your patch. (You may want to make a new branch with this squashed commit.) That single commit should be identical to the patch file you send. You might get a few questions, but mainly thanks for the patch!
 
 While the Apache License covers the submission of contributions, we may ask you (or your company) to sign a "Facebook Contributors License Agreement":http://developers.facebook.com/opensource/cla. We use the exact same agreement as the Apache Software Foundation and Google.
