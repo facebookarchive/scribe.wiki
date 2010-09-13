@@ -7,3 +7,7 @@ Scribe is unique in that clients log entries consisting of two strings, a catego
 Scribe is implemented as a thrift service using the non-blocking C++ server. The installation at facebook runs on thousands of machines and reliably delivers tens of billions of messages a day.
 
 [[Scribe Overview]]
+
+h1. Scribe Discussion Group
+
+"http://groups.google.com/group/scribe-server":http://groups.google.com/group/scribe-server
