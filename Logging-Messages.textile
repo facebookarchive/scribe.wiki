@@ -23,7 +23,9 @@ h3. To send a message to a Scribe Server running on a given machine and port, we
 from thrift.transport import TTransport, TSocket
 from thrift.protocol import TBinaryProtocol
 
-log_entry = scribe.LogEntry(dict(category='test', message='hello world'))
+category='test'
+message='hello world'
+log_entry = scribe.LogEntry(category, message)
 
 socket = TSocket.TSocket(host='localhost', port=1456)
 transport = TTransport.TFramedTransport(socket)
