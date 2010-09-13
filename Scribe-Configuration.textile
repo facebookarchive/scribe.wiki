@@ -63,6 +63,11 @@ h2. Store Configuration Variables
 *max_write_interval*: 10 seconds by default
 * determines how long to let the messages queue for a given category before processing the messages
 
+*must_succeed*:  yes/no
+* Whether to requeue messages and retry if a store failed to process messages.  
+* Note: We recommended using Buffer Stores to specify a secondary store to handle logging failures.
+* default no
+
 __Example:__
 
 bc. <store>
