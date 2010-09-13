@@ -9,21 +9,25 @@ h3.  Global Configuration Variables
 * which port the scribe server will listen on
 * default 0, passed at command line with -p, can also be set in conf file
 
-*max_msg_per_second*: assigned to variable "maxMsgPerSecond"
+*max_msg_per_second*:
 * used in scribeHandler::throttleDeny
 * default 100,000
 
-*max_queue_size*: in bytes, assigned to variable "maxQueueSize"
+*max_queue_size*: in bytes
 * used in scribeHandler::Log
 * default 500,000 bytes
 
-*check_interval*: in seconds, assigned to variable "checkPeriod"
+*check_interval*: in seconds
 * used to control how often to check each store
 * default 5
 
-*new_thread_per_category*: boolean, assigned to variable "newThreadPerCategory"
+*new_thread_per_category*: boolean
 * If true, will create a new thread for every category seen. Otherwise, will only create a single thread for every store defined in the configuration.
 * default true
+
+*num_thrift_server_threads*:
+* Number of threads listening for incoming messages
+* default 1
 
 __Example:__
 <pre><code>port=1463
