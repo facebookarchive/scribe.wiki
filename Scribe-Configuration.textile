@@ -329,8 +329,9 @@ A Thriftfile store is similar to a File store except that it stores messages in 
 
 *file_path*: defaults to "/tmp"
 *base_filename*: defaults to category name
-*rotate_period*: "hourly", "daily", or "never"; "never" by default
+*rotate_period*: "hourly", "daily", "never", or number[suffix]; "never" by default
 * determines how often to create new files
+* suffix may be "s", "m", "h", "d", "w" for seconds (the default), minutes, hours, days and weeks, respectively
 
 *rotate_hour*: 0-23, 1 by default
 * if rotation_period is daily, determines what hour of day to rotate
