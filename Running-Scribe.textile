@@ -1,0 +1,26 @@
+h2. Starting a Scribe Server:
+
+@scribed [ -p <port number> ] [ -c <configuration file> ]@
+
+h2. Stopping a Scribe Server:
+
+@scribe_ctrl stop [ <port number> ]@
+
+h2. Using the scribe_ctrl script to monitor Scribe:
+
+@scribe_ctrl {command} [ <port number> ]@
+
+*scribe_ctrl commands:*
+*status* - Returns 'ALIVE' if the server is running and healthy
+*version* - Returns the version of the Scribe Server
+*alive* - Returns the time the server was started (unix time format, in seconds)
+*stop* - Stops the scribe server gracefully
+*counters* - Returns the following statistics (if non-zero):
+* __received good__: Number of messages received since Scribe Server was started
+* __received bad__: Number of invalid messages received
+* __sent__: Number of messages sent to another Scribe Server
+* __denied for queue size__: Number of requests denied due to a full message queue
+* __denied for rate__: Number of requests denied due to rate limitting
+* __retries__: Number of times Scribe Server had to retry logging a batch of messages
+* __lost__: Number of messages that were not logged. (Recommended configuration: Use BufferStores to avoid lost messages.)
+* __received blank category__: Number of messages received without a message category
