@@ -67,6 +67,9 @@ h2. Store Configuration Variables
 *target_write_size*: 16,384 bytes by default
 * determines how large to let the message queue grow for a given category before processing the messages
 
+*max_batch_size*: 1,024,000 bytes by default (may not be in open-source yet)
+* determines the amount of data from the in-memory store queue to be handled at a time. In practice, this (together with buffer file rotation size) controls how big a thrift call can be.
+
 *max_write_interval*: 10 seconds by default
 * determines how long to let the messages queue for a given category before processing the messages
 
