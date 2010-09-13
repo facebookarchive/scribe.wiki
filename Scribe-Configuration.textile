@@ -202,7 +202,7 @@ retry_interval_range=10
 h2. Bucket Store Configuration
 
 Bucket Stores will hash messages to multiple files using a prefix of each message as the key.
-a Bucket Store must have a substore named "bucket" that is either a File Store or ThriftFile Store.
+You can define each bucket implicitly(using a single 'bucket' definition) or explicitly (using a bucket definition for every bucket).  Bucket Stores that are defined implicitly must have a substore named "bucket" that is either a File Store or ThriftFile Store (see examples).
 
 *num_buckets*: defaults to 1
 * number of buckets to hash into
@@ -213,7 +213,10 @@ a Bucket Store must have a substore named "bucket" that is either a File Store o
 *delimiter*: must be an ascii code between 0 and 255; if 0, uses DEFAULT_DELIMITER (set in common.h)
 * The message prefix up to(but not including) the first occurrence of the delimiter will be used as the key to do the hash/modulo
 
-*bucket_subdir*: the name of each subdirectory will be this name followed by the bucket number
+*remove_key*: yes/no, defaults to no
+* whether to remove the key prefix from each message.
+
+*bucket_subdir*: the name of each subdirectory will be this name followed by the bucket number if a single 'bucket' definition is used
 
 __Example:__
 
@@ -240,7 +243,10 @@ type=bucket
 num_buckets=2
 bucket_type=key_hash
   <bucket0>
-    ...
+    type=file
+    fs_type=std
+    file_path=/tmp/scribetest/bucket0
+    base_filename=bucket0
   </bucket0>
   <bucket1>
     ...
