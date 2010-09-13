@@ -28,7 +28,7 @@ h3.  Global Configuration Variables
 
 *num_thrift_server_threads*:
 * Number of threads listening for incoming messages
-* default 1
+* default 3
 
 __Example:__
 <pre><code>port=1463
