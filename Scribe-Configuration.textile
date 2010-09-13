@@ -128,6 +128,8 @@ File Stores write messages to a file.
 *write_stats*: yes/no, yes by default
 * whether to create a scribe_stats file for each store to keep track of files written
 
+*max_write_size*:  1000000 bytes by default. The file store will flush the data out to the filesystem only if when it has accumulated max_write_size or more number of bytes. Until then the file store keeps the data buffered in memory. max_write_size cannot be more than max_size. Say due to target_write_size 16K messages were buffered. And then the file store was called to save these messages. The file-store will save these 16K messages approximately max_write_size bytes at a time. (A message is never truncated). The file store will hang on to the last piece of partially filled buffer.
+
 __Example:__
 
 bc. <store>
@@ -140,6 +142,7 @@ add_newlines=1
 rotate_period=daily
 rotate_hour=0
 rotate_minute=10
+max_write_size=4096
 </store>
 
 
