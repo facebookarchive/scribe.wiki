@@ -36,4 +36,4 @@ transport.close()</pre></code>
 
 h3. 
 To learn more about the Thrift software framework, visit the Thrift homepage:
-"Thrift":http://developers.facebook.com/thrift/
+"http://developers.facebook.com/thrift/":http://developers.facebook.com/thrift/
