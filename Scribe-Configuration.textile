@@ -210,8 +210,8 @@ You can define each bucket implicitly(using a single 'bucket' definition) or exp
 
 *bucket_type*: "key_hash", "key_modulo", or "random"
 
-*delimiter*: must be an ascii code between 0 and 255; if 0, uses DEFAULT_DELIMITER (set in common.h)
-* The message prefix up to(but not including) the first occurrence of the delimiter will be used as the key to do the hash/modulo
+*delimiter*: must be an ascii code between 1 and 255; otherwise the default delimiter is ':'
+* The message prefix up to(but not including) the first occurrence of the delimiter will be used as the key to do the hash/modulo.  'random' hashing does not use a delimiter.
 
 *remove_key*: yes/no, defaults to no
 * whether to remove the key prefix from each message.
