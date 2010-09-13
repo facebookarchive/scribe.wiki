@@ -115,7 +115,7 @@ File Stores write messages to a file.
 *write_meta*: "yes" or anything else; false by default
 * if the file was rotated, the last line will contain "scribe_meta<new_logfile>: " followed by the next filename
 
-*fs_type*: currently only "std" is supported; "std" by default
+*fs_type*: supports two types "std" and "hdfs". "std" by default
 
 *chunk_size*: 0 by default. If a chunk size is specified, no messages within the file will cross chunk boundaries unless there are messages larger than the chunk size
 
