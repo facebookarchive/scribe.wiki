@@ -11,8 +11,8 @@ These error cases will lead to loss of data:
 * Some multiple component failure cases, such as a resender can't connect to any central server and its local disk fills up
 * Some rare timeout conditions can lead to duplicate messages
 
-Learn how to run Scribe
-Learn how to log messages to Scribe
+[[Running Scribe]]
+[[Logging Messages]]
 
 h2. Configuration
 
@@ -29,4 +29,4 @@ The types of stores currently available are:
 * *thriftfile* - similar to a file store but writes messages into a Thrift TFileTransport file.
 * *multi* - a store that forwards messages to multiple stores.
 
-Learn how to configure Scribe
+[[Scribe Configuration]]
