@@ -208,7 +208,7 @@ a Bucket Store must have a substore named "bucket" that is either a File Store o
 * number of buckets to hash into
 * messages that cannot be hashed into any bucket will be put into a special bucket number 0
 
-*bucket_type*: "key_hash" or "key_modulo"
+*bucket_type*: "key_hash", "key_modulo", or "random"
 
 *delimiter*: must be an ascii code between 0 and 255; if 0, uses DEFAULT_DELIMITER (set in common.h)
 * The message prefix up to(but not including) the first occurrence of the delimiter will be used as the key to do the hash/modulo
@@ -230,6 +230,24 @@ delimiter=58
     file_path=/tmp/scribetest
     base_filename=bucket_me
   </bucket>
+</store>
+
+Instead of using a single 'bucket' definition for all buckets, you can specify each bucket explicitly:
+
+bc. <store>
+category=bucket_me
+type=bucket
+num_buckets=2
+bucket_type=key_hash
+  <bucket0>
+    ...
+  </bucket0>
+  <bucket1>
+    ...
+  </bucket1>
+  <bucket2>
+    ...
+  </bucket2>
 </store>
 
 h2. Null Store Configuration
