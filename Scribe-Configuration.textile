@@ -37,13 +37,16 @@ check_interval=3</code></pre>
 
 h2.  Store Configuration
 
-Scribe Server determines how to log messages based on the Stores defined in the configuration. Every store must specify what message category it handles with two exceptions:
+Scribe Server determines how to log messages based on the Stores defined in the configuration. Every store must specify what message category it handles with three exceptions:
 
 *default store*: The 'default' category handles any category that is not handled by any other store. There can only be one default store.
 * category=default
 
 *prefix stores*: If the specified category ends in a *, the store will handle all categories that begin with the specified prefix.
 * category=web*
+
+*multiple categories*: Can use 'cateogies=' to create multiple stores with a single store definition.
+* categories=rock paper* scissors
 
 h2. Store Configuration Variables
 
