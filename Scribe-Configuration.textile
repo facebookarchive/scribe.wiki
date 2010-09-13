@@ -23,6 +23,7 @@ h3.  Global Configuration Variables
 
 *new_thread_per_category*: yes/no
 * If yes, will create a new thread for every category seen. Otherwise, will only create a single thread for every store defined in the configuration.
+* For prefix stores or the default store, setting this parameter to "no" will cause all messages that match this category to get processed by a single store.  Otherwise, a new store will be created for each unique category name.
 * default yes
 
 *num_thrift_server_threads*:
