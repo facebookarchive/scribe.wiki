@@ -21,9 +21,9 @@ h3.  Global Configuration Variables
 * used to control how often to check each store
 * default 5
 
-*new_thread_per_category*: boolean
-* If true, will create a new thread for every category seen. Otherwise, will only create a single thread for every store defined in the configuration.
-* default true
+*new_thread_per_category*: yes/no
+* If yes, will create a new thread for every category seen. Otherwise, will only create a single thread for every store defined in the configuration.
+* default yes
 
 *num_thrift_server_threads*:
 * Number of threads listening for incoming messages
