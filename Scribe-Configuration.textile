@@ -45,8 +45,10 @@ Scribe Server determines how to log messages based on the Stores defined in the 
 *prefix stores*: If the specified category ends in a *, the store will handle all categories that begin with the specified prefix.
 * category=web*
 
-*multiple categories*: Can use 'cateogies=' to create multiple stores with a single store definition.
+*multiple categories*: Can use 'categories=' to create multiple stores with a single store definition.
 * categories=rock paper* scissors
+
+In the above three cases, Scribe will create a subdirectory for each unique category in File Stores (unless new_thread_per_category is set to false).
 
 h2. Store Configuration Variables
 
