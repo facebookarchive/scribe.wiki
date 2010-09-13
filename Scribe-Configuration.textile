@@ -122,6 +122,9 @@ File Stores write messages to a file.
 *create_symlink*: "yes" or anything else; "yes" by default
 * if true, will maintain a symlink that points to the most recently written file
 
+*write_stats*: yes/no, yes by default
+* whether to create a scribe_stats file for each store to keep track of files written
+
 __Example:__
 
 bc. <store>
