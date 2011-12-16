@@ -173,8 +173,6 @@ h2. Buffer Store Configuration
 
 Buffer Stores must have two sub-stores named "primary" and "secondary". Buffer Stores will first attempt to Log messages to the primary store and only log to the secondary if the primary is not available. Once the primary store comes back online, a Buffer store will read messages out of the secondary store and send them to the primary store (unless replay_buffer=no). Only stores that are readable (store that implement the readOldest() method) may be used as secondary store. Currently, the only readable stores are File Stores and Null Stores.
 
-*max_queue_length*: 2,000,000 messages by default
-* if the number of messages in the queue exceeds this value, the buffer store will switch to writing to the secondary store
 
 *buffer_send_rate*: 1 by default
 * determines, for each check_interval, how many times to read a group of messages from the secondary store and send them to the primary store
