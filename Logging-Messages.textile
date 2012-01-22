@@ -38,6 +38,9 @@ transport.open()
 result = client.Log(messages=[log_entry])
 transport.close()</pre></code>
 
+h3. Other known Scribe log appenders:
+* "Logback Appender":http://code.google.com/p/logback-scribe/
+
 h3. 
 To learn more about the Thrift software framework, visit the Thrift homepage:
 "http://developers.facebook.com/thrift/":http://developers.facebook.com/thrift/
