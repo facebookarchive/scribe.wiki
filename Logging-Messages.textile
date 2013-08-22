@@ -43,4 +43,4 @@ h3. Other known Scribe log appenders:
 
 h3. 
 To learn more about the Thrift software framework, visit the Thrift homepage:
-"http://developers.facebook.com/thrift/":http://developers.facebook.com/thrift/
+"http://thrift.apache.org":http://thrift.apache.org
