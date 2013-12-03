@@ -10,4 +10,4 @@ Scribe is implemented as a thrift service using the non-blocking C++ server. The
 
 h1. Scribe Discussion Group
 
-"http://groups.google.com/group/scribe-server":http://groups.google.com/group/scribe-server
+"http://groups.google.com/group/scribe-server" : http://groups.google.com/group/scribe-server
