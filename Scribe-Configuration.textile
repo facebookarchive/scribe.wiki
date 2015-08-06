@@ -15,7 +15,7 @@ h3.  Global Configuration Variables
 * the default value is 0 and this parameter is ignored if the value is 0. With recent changes this parameter has become less relevant, and max_queue_size should be the parameter used for throttling business
 
 *max_queue_size*: in bytes
-* used in scribeHandler::Log
+* used in scribeHandler::throttleRequest
 * default 5,000,000 bytes
 
 *check_interval*: in seconds
