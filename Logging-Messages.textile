@@ -1,6 +1,7 @@
-h3. Scribe implements the following Thrift interface:
+Scribe implements the following Thrift interface:
 
-<pre><code>enum ResultCode
+```thrift
+enum ResultCode
 {
   OK,
   TRY_LATER
@@ -15,19 +16,21 @@ struct LogEntry
 service scribe extends fb303.FacebookService
 {
   ResultCode Log(1: list<LogEntry> messages);
-}</pre></code>
+}
+```
 
-h3. To send a message to a Scribe Server running on a given machine and port, we simply need to create a Scribe Client and call Log(). Here is an example using Python:
+To send a message to a Scribe Server running on a given machine and port, we simply need to create a Scribe Client and call @Log()@. Here is an example using Python:
 
-<pre><code>from scribe import scribe
+```python
+from scribe import scribe
 from thrift.transport import TTransport, TSocket
 from thrift.protocol import TBinaryProtocol
 
-category='test'
-message='hello world'
+category = 'test'
+message = 'hello world'
 log_entry = scribe.LogEntry(category, message)
 # depending on thrift version
-#   log_entry = scribe.LogEntry(dict(category=category, message=message))
+# log_entry = scribe.LogEntry(dict(category=category, message=message))
 
 socket = TSocket.TSocket(host='localhost', port=1456)
 transport = TTransport.TFramedTransport(socket)
@@ -36,11 +39,10 @@ client = scribe.Client(iprot=protocol, oprot=protocol)
 
 transport.open()
 result = client.Log(messages=[log_entry])
-transport.close()</pre></code>
+transport.close()
+```
 
-h3. Other known Scribe log appenders:
+Other known Scribe log appenders:
 * "Logback Appender":http://code.google.com/p/logback-scribe/
 
-h3. 
-To learn more about the Thrift software framework, visit the Thrift homepage:
-"http://thrift.apache.org":http://thrift.apache.org
+To learn more about the Thrift software framework, visit the Thrift homepage: "http://thrift.apache.org":http://thrift.apache.org
